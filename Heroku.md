@@ -20,4 +20,5 @@
 
 ### Populate DB
 Only once from empty but upgraded DB, with `data.min.json` in `/static/`
+
 `heroku run python populate.py --app oop-stage`
