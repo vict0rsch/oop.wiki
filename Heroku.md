@@ -2,7 +2,7 @@
 * `oop-stage` to test
 * `oop-pro`  for prod
 
-###Connect
+### Connect
 `heroku login`
 
 ### Create PostgreSQL DB
