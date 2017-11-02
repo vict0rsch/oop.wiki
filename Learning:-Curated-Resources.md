@@ -20,5 +20,9 @@
 # Back End
 
 ## Stack
+* Heroku 
+* Flask
+* SQLAlchemy
+* PostgreSQL
 
 ## Resources
