@@ -6,6 +6,8 @@
 * React (from create-react-app)
 * React-Router
 * Redux
+* Material
+* Axios
 
 ## Resources
 
