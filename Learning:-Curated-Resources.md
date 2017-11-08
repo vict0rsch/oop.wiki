@@ -14,6 +14,7 @@
 ### Javascript
 
 ### React
+This project was bootstrapped with [Create React App](https://github.com/facebookincubator/create-react-app). It is a great boilerplate (=ready-to-use starting block) to start from.
 
 ### React Router
 
