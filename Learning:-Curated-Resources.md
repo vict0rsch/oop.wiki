@@ -19,12 +19,9 @@
 
 ### React Router Redux
 [React-redux "connect" explained](http://www.sohamkamani.com/blog/2017/03/31/react-redux-connect-explained/)
-# Back End
 
-## Stack
-* Heroku 
-* Flask
-* SQLAlchemy
-* PostgreSQL
+### Enabling MultiLanguage Support
 
-## Resources
+[Dead simple localization for your React components](https://medium.com/@ryandrewjohnson/adding-multi-language-support-to-your-react-redux-app-cf6e64250050)
+* [Github](https://github.com/ryandrewjohnson/react-localize-redux)
+* [Docs](https://ryandrewjohnson.github.io/react-localize-redux/getting-started/) 
